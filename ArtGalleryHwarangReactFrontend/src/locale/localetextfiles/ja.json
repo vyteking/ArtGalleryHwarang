@@ -12,9 +12,6 @@
         "standard_date_format":"yyyy/MM/dd"
     },
     "Texts":{
-        "webinfo":{
-            "name":"花廊"
-        },
         "common":{
             "OK":"OK",
             "OK_Confirm_btn":"確認",
@@ -75,10 +72,20 @@
             "mainpage":"トップページ",
             "hot":"人気",
             "random_user_page":"ランダムな利用者",
-            "random_submission":"ランダムな投稿"
+            "random_submission":"ランダムな投稿",
+            "terms_of_use":"利用規約",
+            "privacy_policy":"プライバシーポリシー"
         },
         "footer":{
             "displayoptions":"表示設定"
+        },
+        "legal":{
+            "terms_title":"利用規約",
+            "privacy_title":"プライバシーポリシー",
+            "last_updated":"最終更新日：{{date}}",
+            "contents":"目次",
+            "fallback_notice":"この文書はまだお使いの言語で提供されていません。以下に英語版を表示しています。",
+            "not_published":"このサイトの運営者はこの文書を公開していません。"
         },
         "userinfo":{
             "userindex1st":"第一利用者索引",
@@ -244,7 +251,7 @@
             "btn_new_post":"新規投稿",
             "btn_logout_all":"すべてログアウト",
             "confirm_logout_all":"この端末のすべてのアカウントからログアウトしますか？",
-            "welcome_title":"花廊へようこそ",
+            "welcome_title":"{{site_name}}へようこそ",
             "welcome_subtitle":"ログインまたはアカウントを作成して、作品を共有・閲覧しましょう。"
         },
         "systemerror":{

@@ -12,9 +12,6 @@
         "standard_date_format":"yyyy/MM/dd"
     },
     "Texts":{
-        "webinfo":{
-            "name":"花廊"
-        },
         "common":{
             "OK":"確定",
             "OK_Confirm_btn":"確認",
@@ -75,10 +72,20 @@
             "mainpage":"首頁",
             "hot":"熱門",
             "random_user_page":"隨機使用者",
-            "random_submission":"隨機貼文"
+            "random_submission":"隨機貼文",
+            "terms_of_use":"使用條款",
+            "privacy_policy":"隱私權政策"
         },
         "footer":{
             "displayoptions":"顯示選項"
+        },
+        "legal":{
+            "terms_title":"使用條款",
+            "privacy_title":"隱私權政策",
+            "last_updated":"最後更新：{{date}}",
+            "contents":"目錄",
+            "fallback_notice":"本文件尚未提供您所選語言的版本，下方顯示英文版。",
+            "not_published":"本網站的營運者尚未發布此文件。"
         },
         "userinfo":{
             "userindex1st":"第一索引",
@@ -244,7 +251,7 @@
             "btn_new_post":"發布新貼文",
             "btn_logout_all":"全部登出",
             "confirm_logout_all":"要登出此裝置上的所有帳號嗎？",
-            "welcome_title":"歡迎來到花廊",
+            "welcome_title":"歡迎來到{{site_name}}",
             "welcome_subtitle":"登入或註冊帳號，分享和探索藝術作品。"
         },
         "systemerror":{

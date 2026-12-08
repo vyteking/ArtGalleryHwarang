@@ -1,8 +1,11 @@
 import { useState, useEffect } from 'react';
 import './footer.css';
+
 import { useClassNames } from '../../base';
 import { GetLocalesList } from '../../locale/localeslist';
 import { useLocale } from '../../locale/localeoptions';
+
+import { AdjustmentsHorizontalIcon } from '@heroicons/react/24/outline';
 
 function formatDate(date: Date, pattern: string): string {
     const dd   = String(date.getDate()).padStart(2, '0');
@@ -73,8 +76,8 @@ function Footer({ toggleDisplayOption, toggleDateTime }: FooterProps) {
     return (
         <footer id="footertag" className={getClassNames('layout')}>
             <div id="footerDiv" className={getClassNames('')}>
-                <button id="displayoptionDiv" className={getClassNames('footerobject')} onClick={toggleDisplayOption}>
-                    {localeTxt.footer.displayoptions}
+                <button id="displayoptionDiv" className={getClassNames('footerobject')} onClick={toggleDisplayOption} title={localeTxt.footer.displayoptions}>
+                    <AdjustmentsHorizontalIcon aria-hidden="true" />{/*{localeTxt.footer.displayoptions}*/}
                 </button>
                 <span className={getClassNames('footerobject')} onClick={toggleDateTime} style={{ cursor: 'pointer' }}>
                     <DateTime />

@@ -4,6 +4,7 @@ import { useLocale } from '../locale/localeoptions';
 import { useSession } from '../SessionProvider';
 import type { SessionUser } from '../session';
 import './headeruserstatusbox.css';
+import { UserCircleIcon } from '@heroicons/react/24/outline'; 
 
 interface AccountEntryProps {
     user: SessionUser;
@@ -103,7 +104,7 @@ function UserinfoboxWhileNonLoggedIn() {
     return (
         <div id="loginbox" className={getClassNames("topbox")}>
             <div className={getClassNames("")}>
-                <Link to='/login'><div id="LogoutUserIcon" className={getClassNames("")}></div></Link>
+                <Link to='/login'><div id="LogoutUserIcon" className={getClassNames("")}><UserCircleIcon aria-hidden="true" /></div></Link>
             </div>
             <div className={getClassNames("")}>
                 <Link to='/login'><div id="PleaseLogin" className={getClassNames("")}>{localeTxt.useroptions.Login}</div></Link>

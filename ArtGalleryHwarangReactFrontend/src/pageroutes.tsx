@@ -14,6 +14,8 @@ const FollowingList = lazy(() => import('./userinfo/following_followers').then(m
 const FollowersList = lazy(() => import('./userinfo/following_followers').then(m => ({ default: m.FollowersList })));
 const PostView = lazy(() => import('./post/postview'));
 const PostEditor = lazy(() => import('./post/posteditor'));
+const TermsOfUse = lazy(() => import('./about/terms'));
+const PrivacyPolicy = lazy(() => import('./about/privacy'));
 
 function PageRoutes() {
     return (
@@ -38,6 +40,8 @@ function PageRoutes() {
                 <Route path="/p/:postindex/edit" element={<PostEditor />} />
                 <Route path="/newpost" element={<PostEditor />} />
                 <Route path="/p/random" element={<Homepage />} />
+                <Route path="/terms" element={<TermsOfUse />} />
+                <Route path="/privacy" element={<PrivacyPolicy />} />
                 <Route path="*" element={<Navigate to="/" />} />
             </Routes>
         </Suspense>

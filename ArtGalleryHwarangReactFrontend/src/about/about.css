@@ -1,0 +1,130 @@
+/* ============================================================
+ * About pages: shared base styles
+ *
+ * Used by the Terms of Use and Privacy Policy pages
+ * (legaldocument.tsx). Page-specific styles live in
+ * terms.css and privacy.css, scoped with .legal-page--terms
+ * and .legal-page--privacy.
+ *
+ * Sizes use logical properties (inline/block) so the layout
+ * also holds in the vertical (TTB) writing modes.
+ * ============================================================ */
+
+/* ── Layout ────────────────────────────────────────────────── */
+.legal-page {
+    max-inline-size: var(--content-wide);
+    margin-block: var(--sp-8);
+    margin-inline: auto;
+    padding-inline: var(--sp-6);
+    color: var(--c-text);
+    line-height: var(--lh-loose);
+}
+
+/* ── Title block ───────────────────────────────────────────── */
+.legal-page .legal-page__header {
+    padding-block-end: var(--sp-5);
+    margin-block-end: var(--sp-6);
+    border-block-end: 1px solid var(--c-border);
+}
+
+.legal-page .legal-page__title {
+    font-size: var(--text-3xl);
+    font-weight: var(--fw-bold);
+    line-height: var(--lh-tight);
+    margin: 0;
+}
+
+.legal-page .legal-page__updated {
+    margin-block: var(--sp-2) 0;
+    font-size: var(--text-sm);
+    color: var(--c-text-3);
+}
+
+/* ── Notices (fallback language, load error) ───────────────── */
+.legal-page .legal-page__notice {
+    margin-block-end: var(--sp-6);
+    padding: var(--sp-3) var(--sp-4);
+    font-size: var(--text-sm);
+    color: var(--c-text-2);
+    background-color: var(--c-accent-subtle);
+    border-radius: var(--radius-md);
+}
+
+.legal-page .legal-page__notice--error {
+    color: var(--c-danger);
+    background-color: var(--c-danger-subtle);
+    border: 1px solid var(--c-danger-border);
+}
+
+/* ── Intro ─────────────────────────────────────────────────── */
+.legal-page .legal-page__intro {
+    font-size: var(--text-lg);
+    color: var(--c-text-2);
+    margin-block-end: var(--sp-6);
+}
+
+/* ── Table of contents ─────────────────────────────────────── */
+.legal-page .legal-page__toc {
+    margin-block-end: var(--sp-8);
+    padding: var(--sp-4) var(--sp-5);
+    background-color: var(--c-bg-subtle);
+    border: 1px solid var(--c-border);
+    border-radius: var(--radius-lg);
+}
+
+.legal-page .legal-page__toc-title {
+    font-size: var(--text-sm);
+    font-weight: var(--fw-semibold);
+    color: var(--c-text-2);
+    margin: 0 0 var(--sp-2);
+}
+
+.legal-page .legal-page__toc ol {
+    margin: 0;
+    padding-inline-start: var(--sp-5);
+    font-size: var(--text-sm);
+}
+
+.legal-page .legal-page__toc a {
+    color: var(--c-accent);
+    text-decoration: none;
+}
+.legal-page .legal-page__toc a:hover { text-decoration: underline; }
+
+/* ── Sections ──────────────────────────────────────────────── */
+.legal-page .legal-page__section {
+    margin-block-end: var(--sp-8);
+    /* Keep headings clear of the fixed header when jumping from the contents list. */
+    scroll-margin-block-start: calc(var(--header-height, 50px) + var(--sp-4));
+}
+
+.legal-page .legal-page__heading {
+    font-size: var(--text-xl);
+    font-weight: var(--fw-semibold);
+    line-height: var(--lh-tight);
+    margin: 0 0 var(--sp-3);
+}
+
+.legal-page p {
+    margin: 0 0 var(--sp-3);
+}
+
+.legal-page .legal-page__body ul,
+.legal-page .legal-page__intro ul {
+    margin: 0 0 var(--sp-3);
+    padding-inline-start: var(--sp-6);
+}
+
+.legal-page .legal-page__body li {
+    margin-block-end: var(--sp-1);
+}
+
+/* ── Mobile ────────────────────────────────────────────────── */
+@media (max-width: 767px) {
+    .legal-page {
+        margin-block: var(--sp-6);
+        padding-inline: var(--sp-4);
+    }
+    .legal-page .legal-page__title { font-size: var(--text-2xl); }
+    .legal-page .legal-page__intro { font-size: var(--text-base); }
+}

@@ -13,6 +13,12 @@ COPY . .
 ARG VITE_API_URL=http://localhost:8000/
 ENV VITE_API_URL=$VITE_API_URL
 
+# Displayed site name (see .env.example). Empty = the project's codename.
+ARG VITE_SITE_NAME=
+ARG VITE_SITE_NAME_LOCALIZED=
+ENV VITE_SITE_NAME=$VITE_SITE_NAME
+ENV VITE_SITE_NAME_LOCALIZED=$VITE_SITE_NAME_LOCALIZED
+
 RUN npm run build
 
 # Runtime stage: serve only the built files. Node, the sources and the dev server are not included.

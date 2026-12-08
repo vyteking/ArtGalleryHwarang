@@ -12,9 +12,6 @@
         "standard_date_format":"yyyy-MM-dd"
     },
     "Texts":{
-        "webinfo":{
-            "name":""
-        },
         "common":{
             "OK":"",
             "OK_Confirm_btn":"",
@@ -120,10 +117,20 @@
             "mainpage":"",
             "hot":"",
             "random_user_page":"",
-            "random_submission":""
+            "random_submission":"",
+            "terms_of_use":"",
+            "privacy_policy":""
         },
         "footer":{
             "displayoptions":""
+        },
+        "legal":{
+            "terms_title":"",
+            "privacy_title":"",
+            "last_updated":"",
+            "contents":"",
+            "fallback_notice":"",
+            "not_published":""
         },
         "userinfo":{
             "userindex1st":"", 
@@ -317,6 +324,7 @@
         "The 'code-variant' field is the language code with a variant suffix to specify the using script (Latin, Cyrillic, Traditional Chinese, Simplified Chinese, etc.). ", 
         "The 'code-REGIONCODE' field is the language code with a region suffix to specify the geographical variant. For example, 'en-US' is English in the United States, 'en-GB' is English in the United Kingdom, 'zh-CN' is Simplified Chinese in Mainland China, 'zh-TW' is Traditional Chinese in Taiwan. ",
         "The 'name' field is the native name of the language in that language.",
+        "Texts may contain {{site_name}}: the site name, which is set per deployment (VITE_SITE_NAME / VITE_SITE_NAME_LOCALIZED), not in the locale files. ",
         "format-number_*_separator: the characters used for digit groups and decimals (a plain space is rendered non-breaking). Where groups go follows the CLDR rules of LocaleInfo-code. ",
         "LocaleInfo-direction: ",
         "- 0=LR_TB: Left to right and top to bottom. Latin, Cyrillic, Greek, Armenian, Georgian, and so on",

@@ -12,9 +12,6 @@
         "standard_date_format":"yyyy/MM/dd"
     },
     "Texts":{
-        "webinfo":{
-            "name":"花廊"
-        },
         "common":{
             "OK":"确定",
             "OK_Confirm_btn":"确认",
@@ -75,10 +72,20 @@
             "mainpage":"首页",
             "hot":"热门",
             "random_user_page":"随机用户",
-            "random_submission":"随机帖子"
+            "random_submission":"随机帖子",
+            "terms_of_use":"使用条款",
+            "privacy_policy":"隐私政策"
         },
         "footer":{
             "displayoptions":"显示选项"
+        },
+        "legal":{
+            "terms_title":"使用条款",
+            "privacy_title":"隐私政策",
+            "last_updated":"最后更新：{{date}}",
+            "contents":"目录",
+            "fallback_notice":"本文档尚未提供您所选语言的版本，下方显示英文版。",
+            "not_published":"本网站的运营者尚未发布此文档。"
         },
         "userinfo":{
             "userindex1st":"第一索引",
@@ -244,7 +251,7 @@
             "btn_new_post":"发布新帖子",
             "btn_logout_all":"全部退出登录",
             "confirm_logout_all":"要登出此设备上的所有账号吗？",
-            "welcome_title":"欢迎来到花廊",
+            "welcome_title":"欢迎来到{{site_name}}",
             "welcome_subtitle":"登录或注册账号，分享和探索艺术作品。"
         },
         "systemerror":{

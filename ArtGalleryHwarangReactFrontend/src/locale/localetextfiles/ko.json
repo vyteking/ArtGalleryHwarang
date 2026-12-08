@@ -12,9 +12,6 @@
         "standard_date_format":"yyyy/MM/dd"
     },
     "Texts":{
-        "webinfo":{
-            "name":"화랑"
-        },
         "common":{
             "OK":"네",
             "OK_Confirm_btn":"확인",
@@ -75,10 +72,20 @@
             "mainpage":"첫화면",
             "hot":"인기",
             "random_user_page":"임의사용자",
-            "random_submission":"임의작품"
+            "random_submission":"임의작품",
+            "terms_of_use":"이용약관",
+            "privacy_policy":"개인정보처리방침"
         },
         "footer":{
             "displayoptions":"표시설정"
+        },
+        "legal":{
+            "terms_title":"이용약관",
+            "privacy_title":"개인정보처리방침",
+            "last_updated":"최종 수정일: {{date}}",
+            "contents":"목차",
+            "fallback_notice":"이 문서는 아직 선택한 언어로 제공되지 않습니다. 아래에 영어판을 표시합니다.",
+            "not_published":"이 사이트의 운영자가 이 문서를 게시하지 않았습니다."
         },
         "userinfo":{
             "userindex1st":"사용자색인 1",
@@ -244,7 +251,7 @@
             "btn_new_post":"새 게시물",
             "btn_logout_all":"전체 로그아웃",
             "confirm_logout_all":"이 기기의 로그인된 모든 계정을 로그아웃할까요?",
-            "welcome_title":"화랑에 오신 것을 환영합니다",
+            "welcome_title":"{{site_name}}에 오신 것을 환영합니다",
             "welcome_subtitle":"로그인하거나 계정을 만들어 작품을 공유하고 감상해 보세요."
         },
         "systemerror":{

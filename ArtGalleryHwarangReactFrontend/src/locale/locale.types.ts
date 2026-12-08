@@ -25,9 +25,6 @@ export interface PluralForm {
 }
 
 export interface LocaleTexts {
-    webinfo: {
-        name: string;
-    };
     common: {
         OK: string;
         OK_Confirm_btn: string;
@@ -71,9 +68,22 @@ export interface LocaleTexts {
         hot: string;
         random_user_page: string;
         random_submission: string;
+        terms_of_use: string;
+        privacy_policy: string;
     };
     footer: {
         displayoptions: string;
+    };
+    /** UI strings for the Terms of Use / Privacy Policy pages. The document text itself is in src/about/documents. */
+    legal: {
+        terms_title: string;
+        privacy_title: string;
+        /** Contains {{date}}. */
+        last_updated: string;
+        contents: string;
+        fallback_notice: string;
+        /** Shown when the operator of the site has not provided the document. */
+        not_published: string;
     };
     userinfo: {
         userindex1st: string;
@@ -208,6 +218,7 @@ export interface LocaleTexts {
         btn_new_post: string;
         btn_logout_all: string;
         confirm_logout_all: string;
+        /** Contains {{site_name}}. */
         welcome_title: string;
         welcome_subtitle: string;
     };

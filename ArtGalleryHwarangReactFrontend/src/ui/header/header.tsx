@@ -4,6 +4,9 @@ import './header.css';
 import { useLocale } from '../../locale/localeoptions';
 import { useClassNames } from '../../base';
 import { useSession } from '../../SessionProvider';
+import { useSiteName } from '../../siteinfo';
+
+import { Bars3Icon } from '@heroicons/react/24/outline';
 
 function Usericon() {
     const { currentUser } = useSession();
@@ -28,16 +31,17 @@ interface HeaderProps {
 function Header({ toggleSidebar, toggleUserInfoBox }: HeaderProps) {
     const getClassNames = useClassNames();
     const { localeTxt } = useLocale();
+    const siteName = useSiteName();
 
     return (
         <header id="headertag" className={getClassNames('layout')}>
             <div id="headerDiv" className={getClassNames('flexboxtype1')}>
-                <button id="menubuttonspan" className={getClassNames('headerobject')} onClick={toggleSidebar}>
-                    {/* {localeTxt.header.menu} */}<img id="menuImg" src="" />
+                <button id="menubuttonspan" className={getClassNames('headerobject')} onClick={toggleSidebar} title={localeTxt.header.menu} aria-label={localeTxt.header.menu}>
+                    <Bars3Icon id="menuImg" aria-hidden="true" />{/* {localeTxt.header.menu} */}
                 </button>
                 <span id="headercentre" className={getClassNames('headerobject')}>
                     <span id="headertitle" className={getClassNames('headerobject')}>
-                        <Link to="/">{localeTxt.webinfo.name}<img id="titleImg" src="" /></Link>
+                        <Link to="/">{siteName}<img id="titleImg" src="" /></Link>
                     </span>
                 </span>
                 <span id="headeruserinfospan" className={getClassNames('headerobject')} onClick={toggleUserInfoBox}>

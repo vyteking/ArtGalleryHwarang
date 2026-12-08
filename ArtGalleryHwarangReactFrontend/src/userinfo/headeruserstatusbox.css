@@ -170,3 +170,16 @@
     background-color: var(--c-danger-subtle);
     color: var(--c-danger);
 }
+
+/* Default user icon shown when no one is logged in */
+#LogoutUserIcon {
+    display: flex;
+    justify-content: center;
+    color: var(--c-text-2);
+    transition: color var(--t-base);
+}
+#LogoutUserIcon:hover { color: var(--c-text); }
+#LogoutUserIcon svg {
+    width: 64px;
+    height: 64px;
+}

@@ -12,9 +12,6 @@
         "standard_date_format":"dd/MM/yyyy"
     },
     "Texts":{
-        "webinfo":{
-            "name":"Hwarang"
-        },
         "common":{
             "OK":"OK",
             "OK_Confirm_btn":"OK",
@@ -84,10 +81,20 @@
             "mainpage":"Página principal",
             "hot":"Popular",
             "random_user_page":"Usuario aleatorio",
-            "random_submission":"Publicación aleatoria"
+            "random_submission":"Publicación aleatoria",
+            "terms_of_use":"Términos de uso",
+            "privacy_policy":"Política de privacidad"
         },
         "footer":{
             "displayoptions":"Opciones de visualización"
+        },
+        "legal":{
+            "terms_title":"Términos de uso",
+            "privacy_title":"Política de privacidad",
+            "last_updated":"Última actualización: {{date}}",
+            "contents":"Contenido",
+            "fallback_notice":"Este documento aún no está disponible en tu idioma. A continuación se muestra la versión en inglés.",
+            "not_published":"El operador de este sitio no ha publicado este documento."
         },
         "userinfo":{
             "userindex1st":"1.er índice de usuario",
@@ -253,7 +260,7 @@
             "btn_new_post":"Nueva publicación",
             "btn_logout_all":"Cerrar todas las sesiones",
             "confirm_logout_all":"¿Cerrar sesión en todas las cuentas en este dispositivo?",
-            "welcome_title":"Bienvenido a Hwarang",
+            "welcome_title":"Bienvenido a {{site_name}}",
             "welcome_subtitle":"Inicia sesión o crea una cuenta para compartir y explorar arte."
         },
         "systemerror":{

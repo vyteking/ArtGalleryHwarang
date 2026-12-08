@@ -12,9 +12,6 @@
         "standard_date_format":"yyyy/MM/dd"
     },
     "Texts":{
-        "webinfo":{
-            "name":"花廊"
-        },
         "common":{
             "OK":"네",
             "OK_Confirm_btn":"確認",
@@ -75,10 +72,20 @@
             "mainpage":"첫畵面",
             "hot":"人氣",
             "random_user_page":"任意使用者",
-            "random_submission":"任意作品"
+            "random_submission":"任意作品",
+            "terms_of_use":"利用約款",
+            "privacy_policy":"個人情報處理方針"
         },
         "footer":{
             "displayoptions":"標示設定"
+        },
+        "legal":{
+            "terms_title":"利用約款",
+            "privacy_title":"個人情報處理方針",
+            "last_updated":"最終修正日: {{date}}",
+            "contents":"目次",
+            "fallback_notice":"이文書는아직選擇한言語로提供되지않습니다。아래에英語版을標示합니다。",
+            "not_published":"이 사이트의 運營者가 이 文書를 揭示하지 않았습니다."
         },
         "userinfo":{
             "userindex1st":"使用者索引１",
@@ -115,7 +122,7 @@
             "btn_Signup":"會員加入",
             "btn_reset":"初期化",
             "error_AllFieldsRequired":"모든項目을入力해주세요。",
-            "error_InvalidCredentials":"使用者아이디또는暗號가올바르지않습니다。"
+            "error_InvalidCredentials":"使用者아이디또는暗號가옳바르지않습니다。"
         },
         "signup":{
             "scr_SignUp":"會員加入",
@@ -151,7 +158,7 @@
             "PlatinumUser":"白金級"
         },
         "userinfopage":{
-            "loading_user_info":"使用者情報를불러오는中...",
+            "loading_user_info":"使用者情報를불러오는中…",
             "user_not_found":"使用者를찾을수없습니다。",
             "load_error":"使用者情報를불러오지못했습니다。",
             "not_set":"未設定",
@@ -177,7 +184,7 @@
             "show_less":"접기",
             "no_submissions":"아직揭示物이없습니다。",
             "load_more":"더불러오기",
-            "loading_submissions":"揭示物을불러오는中...",
+            "loading_submissions":"揭示物을불러오는中…",
             "private":"非公開",
             "view_details":"詳細情報"
         },
@@ -244,7 +251,7 @@
             "btn_new_post":"새揭示物",
             "btn_logout_all":"全體接續끊기",
             "confirm_logout_all":"이機器의로그인된모든計定을로그아웃할가요？",
-            "welcome_title":"花廊에오신것을歡迎합니다",
+            "welcome_title":"{{site_name}}에오신것을歡迎합니다",
             "welcome_subtitle":"接續하거나計定을만들어作品을共有하고鑑賞해보세요。"
         },
         "systemerror":{

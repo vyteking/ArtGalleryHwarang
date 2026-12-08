@@ -1,0 +1,84 @@
+{
+    "last_updated": "2026-12-08",
+    "intro": [
+        "These Terms of Use (\"Terms\") govern your access to and use of [Service name] (the \"Service\"), operated by [Operator name] (\"we\", \"us\"). By creating an account or using the Service, you agree to these Terms. If you do not agree, please do not use the Service."
+    ],
+    "sections": [
+        {
+            "heading": "Accounts",
+            "body": [
+                "You need an account to post work, comment, or follow other users. You must provide accurate information and keep your password secure. You are responsible for all activity that takes place under your account.",
+                "You may not create accounts by automated means, impersonate another person, or use another person's account without permission."
+            ]
+        },
+        {
+            "heading": "Your content",
+            "body": [
+                "You keep ownership of the artwork, text, and other material you upload (\"Your Content\").",
+                "By posting Your Content, you grant us a worldwide, non-exclusive, royalty-free licence to host, store, reproduce, resize, and display it, only as needed to operate and promote the Service. This licence ends when you delete Your Content, except for copies kept in backups for a limited time or content that other users have already shared within the Service.",
+                "You confirm that you own Your Content or have the rights needed to post it, and that it does not infringe anyone else's rights."
+            ]
+        },
+        {
+            "heading": "Acceptable use",
+            "body": [
+                "You agree not to:",
+                {
+                    "list": [
+                        "post content that infringes copyright, trademarks, or other rights;",
+                        "post illegal content, or content that harasses, threatens, or discriminates against others;",
+                        "post sexually explicit content involving adults without consent, or real life minors, under any circumstances;",
+                        "post sexual exploitation or abuse materials either involving adults or real life minors;",
+                        "post other people's personal information without their consent;",
+                        "send spam or misleading content, or manipulate likes, follows, or rankings;",
+                        "interfere with, disrupt, or try to gain unauthorised access to the Service or its systems;",
+                        "scrape or bulk-download content from the Service without permission."
+                    ]
+                }
+            ]
+        },
+        {
+            "heading": "Copyright complaints",
+            "body": [
+                "If you believe content on the Service infringes your copyright, contact us at [contact email] with a description of the work, the location of the infringing content, and your contact details. We will review the complaint and may remove the content."
+            ]
+        },
+        {
+            "heading": "Moderation and termination",
+            "body": [
+                "We may remove content or suspend or close accounts that break these Terms or the law, or that put other users or the Service at risk. Where practical, we will tell you the reason.",
+                "You may stop using the Service and delete your account at any time."
+            ]
+        },
+        {
+            "heading": "Service availability",
+            "body": [
+                "We work to keep the Service running but do not guarantee that it will always be available, error-free, or that content will never be lost. Keep your own copies of your work. We may change, suspend, or discontinue features of the Service."
+            ]
+        },
+        {
+            "heading": "Disclaimer and limitation of liability",
+            "body": [
+                "The Service is provided \"as is\" without warranties of any kind, to the extent permitted by law. To the extent permitted by law, we are not liable for indirect or consequential losses, or for content posted by other users. Nothing in these Terms limits liability that cannot be limited by law."
+            ]
+        },
+        {
+            "heading": "Changes to these Terms",
+            "body": [
+                "We may update these Terms. When we make significant changes, we will notify you on the Service before they take effect. If you keep using the Service after the changes take effect, you accept the updated Terms."
+            ]
+        },
+        {
+            "heading": "Governing law",
+            "body": [
+                "These Terms are governed by the laws of [jurisdiction]. Disputes will be handled by the competent courts of [jurisdiction], unless the law of your country of residence requires otherwise."
+            ]
+        },
+        {
+            "heading": "Contact",
+            "body": [
+                "Questions about these Terms can be sent to [contact email]."
+            ]
+        }
+    ]
+}

@@ -1,0 +1,15 @@
+/* ============================================================
+ * Terms of Use page
+ * Base styles: about.css. Rules here apply only to this page.
+ * ============================================================ */
+
+/* Numbered section headings: "1. Accounts", "2. Your content", … */
+.legal-page--terms .legal-page__body {
+    counter-reset: terms-section;
+}
+
+.legal-page--terms .legal-page__heading::before {
+    counter-increment: terms-section;
+    content: counter(terms-section) ". ";
+    color: var(--c-accent);
+}

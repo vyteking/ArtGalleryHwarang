@@ -1,0 +1,10 @@
+/* ============================================================
+ * Privacy Policy page
+ * Base styles: about.css. Rules here apply only to this page.
+ * ============================================================ */
+
+/* Section headings marked with an accent bar instead of numbers. */
+.legal-page--privacy .legal-page__heading {
+    padding-inline-start: var(--sp-3);
+    border-inline-start: 3px solid var(--c-accent);
+}

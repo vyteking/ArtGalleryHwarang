@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Terms of Use / Privacy Policy of a running instance (templates: docs/legal-templates)
+src/about/documents/*/*.json

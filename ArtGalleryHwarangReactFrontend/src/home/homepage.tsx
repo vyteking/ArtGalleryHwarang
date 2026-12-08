@@ -7,6 +7,7 @@ import { useMessagebox } from '../ui/messagebox/messageboxcontext';
 import { useSession } from '../SessionProvider';
 import type { SessionUser } from '../session';
 import type { LocaleTexts } from '../locale/locale.types';
+import { useSiteName, withSiteName } from '../siteinfo';
 
 interface AccountRowProps {
     user: SessionUser;
@@ -52,6 +53,7 @@ function Homepage() {
     const getClassNames = useClassNames();
     const { showConfirm } = useMessagebox();
     const t = useLang('homepage');
+    const siteName = useSiteName();
     const tOpt = useLang('useroptions');
     const { currentUser, accounts, logout, switchAccount } = useSession();
 
@@ -116,7 +118,7 @@ function Homepage() {
                 </div>
             ) : (
                 <div className={getClassNames('home-welcome-card')}>
-                    <h1 className={getClassNames('home-welcome-card__title')}>{t.welcome_title}</h1>
+                    <h1 className={getClassNames('home-welcome-card__title')}>{withSiteName(t.welcome_title, siteName)}</h1>
                     <p className={getClassNames('home-welcome-card__subtitle')}>{t.welcome_subtitle}</p>
                     <div className={getClassNames('home-welcome-card__actions')}>
                         <button type="button" className="btn-primary" onClick={() => navigate('/login')}>

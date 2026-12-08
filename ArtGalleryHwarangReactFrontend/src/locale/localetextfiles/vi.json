@@ -12,9 +12,6 @@
         "standard_date_format":"dd/MM/yyyy"
     },
     "Texts":{
-        "webinfo":{
-            "name":"Hoa Lang"
-        },
         "common":{
             "OK":"Đồng ý",
             "OK_Confirm_btn":"Đồng ý",
@@ -75,10 +72,20 @@
             "mainpage":"Trang chủ",
             "hot":"Nổi bật",
             "random_user_page":"Người dùng ngẫu nhiên",
-            "random_submission":"Bài đăng ngẫu nhiên"
+            "random_submission":"Bài đăng ngẫu nhiên",
+            "terms_of_use":"Điều khoản sử dụng",
+            "privacy_policy":"Chính sách quyền riêng tư"
         },
         "footer":{
             "displayoptions":"Tùy chọn hiển thị"
+        },
+        "legal":{
+            "terms_title":"Điều khoản sử dụng",
+            "privacy_title":"Chính sách quyền riêng tư",
+            "last_updated":"Cập nhật lần cuối: {{date}}",
+            "contents":"Mục lục",
+            "fallback_notice":"Tài liệu này chưa có bằng ngôn ngữ của bạn. Bản tiếng Anh được hiển thị bên dưới.",
+            "not_published":"Đơn vị vận hành trang web này chưa công bố tài liệu này."
         },
         "userinfo":{
             "userindex1st":"Chỉ số người dùng thứ 1",
@@ -244,7 +251,7 @@
             "btn_new_post":"Bài đăng mới",
             "btn_logout_all":"Đăng xuất tất cả",
             "confirm_logout_all":"Đăng xuất khỏi tất cả tài khoản trên thiết bị này?",
-            "welcome_title":"Chào mừng đến với Hoa Lang",
+            "welcome_title":"Chào mừng đến với {{site_name}}",
             "welcome_subtitle":"Đăng nhập hoặc tạo tài khoản để chia sẻ và khám phá nghệ thuật."
         },
         "systemerror":{

@@ -41,6 +41,11 @@
     background-color: var(--c-surface);
     color: var(--c-text);
 }
+#displayoptionDiv svg {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+}
 
 /* Locale selector */
 #localelist {

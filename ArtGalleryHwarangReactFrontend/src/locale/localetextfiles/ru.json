@@ -12,9 +12,6 @@
         "standard_date_format":"dd.MM.yyyy"
     },
     "Texts":{
-        "webinfo":{
-            "name":"Hwarang"
-        },
         "common":{
             "OK":"OK",
             "OK_Confirm_btn":"OK",
@@ -102,10 +99,20 @@
             "mainpage":"Главная страница",
             "hot":"Горячее",
             "random_user_page":"Случайный пользователь",
-            "random_submission":"Случайная запись"
+            "random_submission":"Случайная запись",
+            "terms_of_use":"Условия использования",
+            "privacy_policy":"Политика конфиденциальности"
         },
         "footer":{
             "displayoptions":"Настройки отображения"
+        },
+        "legal":{
+            "terms_title":"Условия использования",
+            "privacy_title":"Политика конфиденциальности",
+            "last_updated":"Последнее обновление: {{date}}",
+            "contents":"Содержание",
+            "fallback_notice":"Этот документ пока недоступен на вашем языке. Ниже показана английская версия.",
+            "not_published":"Оператор этого сайта не опубликовал этот документ."
         },
         "userinfo":{
             "userindex1st":"1-й индекс пользователя",
@@ -271,7 +278,7 @@
             "btn_new_post":"Новая запись",
             "btn_logout_all":"Выйти из всех",
             "confirm_logout_all":"Выйти из всех учётных записей на этом устройстве?",
-            "welcome_title":"Добро пожаловать в Hwarang",
+            "welcome_title":"Добро пожаловать в {{site_name}}",
             "welcome_subtitle":"Войдите или создайте учётную запись, чтобы делиться искусством и открывать новое."
         },
         "systemerror":{

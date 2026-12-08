@@ -12,6 +12,7 @@ import Messagebox from './ui/messagebox/messagebox';
 import Footer from './ui/footer/footer';
 import UserInterfaceOption from './ui/userinterfaceoption/userinterfaceoption';
 import { useClassNames } from './base';
+import { useSiteNameAsDocumentTitle } from './siteinfo';
 
 export function App() {
     const [isSidebar0Visible, setSidebar0Visibility] = useState(false);
@@ -19,6 +20,7 @@ export function App() {
     const [isDisplayOptionVisible, setDisplayOptionVisibility] = useState(false);
     const [isDateTimeScreenVisible, setDateTimeScreenVisibility] = useState(false);
     const getClassNames = useClassNames();
+    useSiteNameAsDocumentTitle();
 
     const toggleSidebar0 = () => setSidebar0Visibility(!isSidebar0Visible);
     const toggleUserInfoBox = () => setUserInfoBoxVisibility(!isUserInfoBoxVisible);
