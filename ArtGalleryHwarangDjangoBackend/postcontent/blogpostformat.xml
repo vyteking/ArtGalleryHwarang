@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<BlogPost>
+    <PostInfo
+        version="1.0">
+        <PostContentIndex>123e4567-e89b-12d3-a456-426614174000</PostContentIndex>
+        <Title>Blog Title</Title>
+        <ContainingPosts>
+            <ContainingPost>456e7890-e12b-34d5-a678-901234567890</ContainingPost> <!-- post - _id -->
+        </ContainingPosts>
+        <AuthorID>123e4567-e89b-12d3-a456-426614174000</AuthorID> <!-- userinfo - user_index_1st -->
+    </PostInfo>
+    <Content IsTranslated="false" MainLanguage="en">
+        <!-- Blog Content -->
+        <h1>Welcome to My Blog</h1>
+        <h2>Introduction</h2>
+        <p>This is the first paragraph of my blog post. It introduces the main topic and sets the stage for the discussion.</p>
+        <h2>Main Content</h2>
+        <p>Here is where the main content of the blog post goes. You can include text, images, and other media to support your points.</p>
+        <img src="https://example.com/image.jpg" alt="Example Image" />
+        <img id="image2" src="https://example.com/image2.jpg" alt="Example Image 2" />
+        <h3>Subsection</h3>
+        <p>This subsection provides additional details and examples related to the main content.</p>
+        <h2>Conclusion</h2>
+        <p>In conclusion, this blog post has provided an overview of the topic and offered insights for further exploration.</p>
+    </Content>
+    <Content IsTranslated="true" MainLanguage="en" TranslatedLanguage="ko">
+        <!-- 블로그내용 -->
+        <h1>내 블로그에 오신 것을 환영합니다</h1>
+        <h2>소개</h2>
+        <p>이것은 블로그게시물의 첫 번째 단락입니다. 주요 주제를 소개하고 논의를 위한 무대를 설정합니다.</p>
+        <h2>주요내용</h2>
+        <p>여기에는 블로그 게시물의 주요 내용이 들어갑니다. 텍스트, 이미지 및 기타 미디어를 포함하여 요점을 지원할 수 있습니다.</p>
+        <img src="https://example.com/image.jpg" alt="Example Image" />
+        <img id="image2" src="https://example.com/image2.jpg" alt="Example Image 2" />
+        <h3>하위섹션</h3>
+        <p>이 하위섹션에서는 주요 내용과 관련된 추가 세부 정보와 예제를 제공합니다.</p>
+        <h2>결론</h2>
+        <p>결론적으로, 이 블로그 게시물은 주제에 대한 개요를 제공하고 추가 탐색을 위한 통찰력을 제공했습니다.</p>
+    </Content>
+    <Content IsTranslated="true" MainLanguage="en" TranslatedLanguage="ja">
+        <!-- ブログ内容 -->
+        <h1>私のブログへようこそ</h1>
+        <h2>紹介</h2>
+        <p>これは私のブログ投稿の最初の段落です。主なトピックを紹介し、議論の舞台を設定します。</p>
+        <h2>主な内容</h2>
+        <p>ここでは、ブログ投稿の主な内容が表示されます。テキスト、画像、その他のメディアを含めて、ポイントをサポートできます。</p>
+        <img src="https://example.com/image.jpg" alt="Example Image" />
+        <img id="image2" src="https://example.com/image2.jpg" alt="Example Image 2" />
+        <h3>サブセクション</h3>
+        <p>このサブセクションでは、主要な内容に関連する追加の詳細と例を提供します。</p>
+        <h2>結論</h2>
+        <p>結論として、このブログ投稿ではトピックの概要を提供し、さらなる探求のための洞察を提供しました。</p>
+    </Content>
+    <ContentSummary>
+        Blog Content Summary
+    </ContentSummary>
+    <tags>
+        <tag>Tag1</tag>
+        <tag>Tag2</tag>
+        <tag>Tag3</tag>
+    </tags>
+</BlogPost>
